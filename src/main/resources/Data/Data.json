@@ -1,0 +1,13 @@
+[
+ {"First Name": "John",
+"Last Name" :"Anderson",
+"Address":"245 Oak Street",
+"City" : "New York",
+"State"	: "NY",
+"Zip Code" : "10001",
+"Phone" : "202-555-0147",
+"SSN" : "000-00-0000",
+"Username": "john.anderson28",
+"Password":"Demo@John2026",
+"Confirm":"Demo@John2026",
+  }]
